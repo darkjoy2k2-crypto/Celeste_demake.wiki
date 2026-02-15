@@ -2,6 +2,7 @@
 - LTDK level editor
 - a graphic editor. I giveadvice for photoshop here, but you can use any editor that is able to do the same steps.
 - Code-editor or at least a Text-editor that recognizes c. I use Visual Studio Code and Notepad++.
+- a ready to use python enviroment. Google it; download and install it and set enviroment values properly.
 
 2. Designing a level
 Install and get used to Ltdk and do the tutorials to get a better ubderstanduf what you do.
@@ -27,4 +28,18 @@ Force palette 》load level_palette.ac1 from repository (ltdk-folder). Click ok.
 Go to image 》mode 》Color-table. Set the pink color to black. Select the pipette and then the first color to make it transparent. Save the umage to repository-folder in src/res/levels/
 
 3. Rebuild the project
-Open the celeste
+Open the celeste codespace in visual studio.
+Navigate to src/res/leves.res
+Copy 2 lines from losding a level and change the variable names to a unique name. Change the png name to the one corresponding your saved png.
+
+Rebuild the project for the first time to make intellisense recognize your variable name. Either Strg-Shift-b or write "tasks clean" and "tasks build" in the terminal in the top area.
+
+Copy intgrid.csv from ltdk/1bit/simplified/xour_level to py/transform
+Execute the transformscript by typing tasks transform in the terminal. Go to py/transform/your_level.c
+Chane the name of the variable fitting your needs and copy ghe whole definition.
+
+4. Adjust level.c
+Open src/level.c.
+Paste the copief level-definition to the existing top level-definitions. Take care to use a unique and recognizable name.
+Get used how the existing levels are defined as example. 
+You nedd to create an uniqur area-const, a pickup-const, a platform-const. Locations are set in tile-coordinates (x*8). 
