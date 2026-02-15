@@ -2,7 +2,7 @@
 
 * **Getting Started**
   * [[1-Requirements]]
-  * [[2-Designing-a-Level]]
+  * [[Designing-a-Level]]
 * **Graphics & Assets**
   * [[3-Fitting-Graphics-for-Sega-Genesis]]
 * **Coding & Integration**
