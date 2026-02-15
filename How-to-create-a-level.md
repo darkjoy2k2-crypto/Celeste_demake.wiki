@@ -1,54 +1,48 @@
-1. Requirements:
-- LTDK level editor
-- a graphic editor. I giveadvice for photoshop here, but you can use any editor that is able to do the same steps.
-- Code-editor or at least a Text-editor that recognizes c. I use Visual Studio Code and Notepad++.
-- a ready to use python enviroment. Google it; download and install it and set enviroment values properly.
-
-2. Designing a level
-Install and get used to Ltdk and do the tutorials to get a better ubderstanduf what you do.
-
-Open the 1-bit project in the ltdk folder from the celeste-demake repository.
-
-First, go to saving options and make szre, simolified is checked in the export features.
-
-Create or edit a level in world mode and name it.
-!!! Dimension in x MUST be at least 32 tiles and more important 》》 power of 2 《《. Keep the modulo for later: 32 tiles is 5. 64 means 6. 128 is seven. For success dont go bigger.
-
-Dimension in y should be at least 32 to fill a screen later. I did levels with maximum of 96 yet successfully. Dont blow it.
-
-Switch to layers mode. Draw walls and grids and spikes. Spikes must have exactly one stone tile attached to determinate its direction.
-
-Save the project when you are done.
-
-3. Fit the graphics for Sega Genesis
-
-Open 1bit \simplifief\your_leven_name\simplified\_composite.png in your graphics editor. Further instructions go for Photoshop.
-
-Set color to 255, 0, 255 (pink). Select the flood fill (g). Set tolerance to 1 and neighbour off. Flood-fill the transparent aeea.
-Then Image 》mode 》 indexed.
-Set mode to adaptive. Max colors 16. Dithering off. No transparency.
-Force palette 》load level_palette.ac1 from repository (ltdk-folder). Click ok.
-Go to image 》mode 》Color-table. Set the pink color to black. Select the pipette and then the first color to make it transparent. Save the umage to repository-folder in src/res/levels/
-
-3. Rebuild the project
-Open the celeste codespace in visual studio.
-Navigate to src/res/leves.res
-Copy 2 lines from losding a level and change the variable names to a unique name. Change the png name to the one corresponding your saved png.
-
-Rebuild the project for the first time to make intellisense recognize your variable name. Either Strg-Shift-b or write "tasks clean" and "tasks build" in the terminal in the top area.
-
-Copy intgrid.csv from ltdk/1bit/simplified/xour_level to py/transform
-Execute the transformscript by typing tasks transform in the terminal. Go to py/transform/your_level.c
-Chane the name of the variable fitting your needs and copy ghe whole definition.
-
-4. Adjust level.c
-Open src/level.c.
-Paste the copief level-definition to the existing top level-definitions. Take care to use a unique and recognizable name.
-Get used how the existing levels are defined as example. 
-You nedd to create an uniqur area-const, a pickup-const, a platform-const. Locations are set in tile-coordinates (x*8). 
-
-Extend the last levels-const. Copy it, set the names of your unique area, pickup and platform-const. If you dont have pickups or platforms, use platforms-dummy etc and set count to 0.
-
-4. Testing.
-Rebuid the project and run the rom.
-In title press B & C & START to activate level-select. Select the last level and try.
+​1. Prerequisites
+​Before beginning, ensure you have the following tools installed and configured:
+​LDTK Level Editor: The primary tool for map design.
+​Graphics Editor:  Photoshop is recommended, but any editor supporting indexed color palettes (e.g., GIMP or Aseprite) will work.
+​Code Editor: Visual Studio Code or Notepad++ (ensure C syntax highlighting is active).
+​Python Environment: Python must be installed with "Add to PATH" enabled in your system environment variables.
+​2. Designing the Level
+​Project Setup: Launch LDTK and open the 1-bit project located in the ltdk folder of the Celeste-Demake repository.
+​Export Settings: In the project settings, ensure "Save as simplified" is checked under Export Features.
+​Level Dimensions: Create a new level in World Mode.
+​Width (X): Must be a power of 2 (e.g., 32, 64, or 128 tiles).
+​Note: Remember your power-of-2 exponent for later (32 = 2^5, 64 = 2^6, 128 = 2^7). Do not exceed 128 for stability.
+​Height (Y): Minimum 32 tiles to fill the screen; maximum 96 tiles recommended.
+​Layering: Switch to Layers Mode to draw your walls, grids, and hazards.
+​Spikes: Each spike must have exactly one stone tile attached to it to determine its orientation.
+​Save: Save the project to generate the simplified output files.
+​3. Formatting Graphics for Sega Genesis
+​The Genesis requires a specific indexed color format. Follow these steps in your graphics editor:
+​Open Source: Load ltdk/1bit/simplified/[Your_Level_Name]/_composite.png.
+​Transparency Prep: * Set your foreground color to Pink (255, 0, 255).
+​Use the Flood Fill (G) tool (Tolerance: 1, Contiguous: Off) to fill all transparent areas with pink.
+​Indexing:
+​Go to Image > Mode > Indexed Color.
+​Palette: Local (Adaptive) | Colors: 16 | Dither: None.
+​Apply Palette:
+​Under the Palette options, select Custom/Load and load level_palette.act from the repository's ltdk folder.
+​Final Polish:
+​Go to Image > Mode > Color Table.
+​Change the Pink slot to Black. Use the eyedropper to ensure the first color index is set for transparency.
+​Save the file to src/res/levels/.
+​4. Rebuilding the Project
+​Resource Linkage: In VS Code, open src/res/levels.res. Copy an existing level entry and update the variable names and file path to match your new PNG.
+​Initial Build: Run a build (Ctrl+Shift+B or type tasks build in the terminal) so Intellisense recognizes your new variables.
+​Data Transformation:
+​Copy intgrid.csv from your LDTK export folder to py/transform.
+​Run the command tasks transform in the terminal.
+​Open the generated .c file in py/transform/[Your_Level], rename the variable as needed, and copy the entire definition.
+​5. Adjusting level.c
+​Level Definition: Open src/level.c and paste your copied level definition at the top. Ensure the name is unique.
+​Constants: Define your area-const, pickup-const, and platform-const.
+​Note: Use tile coordinates (X \times 8).
+​If your level has no pickups or platforms, use the platforms-dummy constant and set the count to 0.
+​Registration: Scroll to the levels-const array and add your new level, referencing the unique constants you just created.
+​6. Testing
+​Rebuild the project and launch the ROM.
+​At the Title Screen, press B + C + Start to open the Level Select menu.
+​Navigate to your level and test the mechanics.
+​Would you like me to create a quick reference table for the power-of-2 tile calculations?
