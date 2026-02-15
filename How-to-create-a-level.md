@@ -1,27 +1,28 @@
-# 🏔️ Celeste-Demake: Level Creation Guide
 
-This guide covers the technical workflow for adding new levels to the Celeste-Demake for Sega Genesis.
+# 🛠️ 1. Requirements
+
+Before you begin, you must have a functioning development environment. Ensure all the following tools are installed.
+
+### 🏗️ Level Editor
+* **LDTK (Level Designer Toolkit):** The primary tool for map creation.
+    * **Action:** [Download LDTK](https://ldtk.io/)
+    * **Note:** It is highly recommended to do the built-in tutorials to understand the layer and grid systems before editing the project.
+
+### 🎨 Graphics Editor
+* **Adobe Photoshop:** The industry standard, used for the specific instructions in this wiki.
+    * **Action:** [Adobe Photoshop Official](https://www.adobe.com/products/photoshop.html)
+* **Alternatives:** You can use any editor capable of handling indexed color palettes and `.act` files (e.g., [GIMP](https://www.gimp.org/) or [Aseprite](https://www.aseprite.org/)).
+
+### 💻 Code & Text Editors
+You need an editor that recognizes C syntax for editing resource files and level definitions.
+* **Visual Studio Code (Recommended):** [Download VS Code](https://code.visualstudio.com/)
+* **Notepad++:** [Download Notepad++](https://notepad-plus-plus.org/)
+
+### 🐍 Python Environment
+A ready-to-use Python environment is required to run the `transformscript`.
+* **Action:** [Download Python](https://www.python.org/downloads/)
+* **CRITICAL:** During installation, you must check the box that says **"Add Python to PATH"**. 
+* **Verify:** If you are unsure, search "how to set environment values for Python" to ensure your terminal can execute python commands globally.
 
 ---
-
-## 🛠️ 1. Required Toolchain
-* **LDTK Level Editor:** For map geometry and object placement.
-* **Graphics Editor:** Photoshop (recommended), GIMP, or Aseprite.
-* **Code Editor:** Visual Studio Code or Notepad++.
-* **Python 3.x:** Must be installed and added to your System PATH.
-
----
-
-## 🗺️ 2. Map Design Rules (LDTK)
-1. **Open Project:** Load `ltdk/1-bit.ldtk` from the repository.
-2. **Export Settings:** Go to **Project Settings** and ensure **"Save as simplified"** is checked.
-3. **Dimensions:** * **Width (X):** Must be a **Power of 2** (32, 64, or 128 tiles).
-    * **Height (Y):** Minimum 32 tiles; maximum 96 recommended.
-
-| Tile Width | Exponent ($2^n$) |
-| :--- | :--- |
-| 32 | 5 |
-| 64 | 6 |
-| 128 | 7 |
-
-> 💡 **Spike Direction:** Attach exactly one stone tile to a spike to determine its orientation.
+**Next Step:** [[2-Designing-a-Level]]
