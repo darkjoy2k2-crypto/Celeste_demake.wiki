@@ -1,12 +1,12 @@
 ### 🏔️ Celeste-Demake Wiki
 
 * **Getting Started**
-  * [[1-Requirements]]
+  * [[Requirements]]
   * [[Designing-a-Level]]
 * **Graphics & Assets**
-  * [[3-Fitting-Graphics-for-Sega-Genesis]]
+  * [[Fitting-Graphics-for-Sega-Genesis]]
 * **Coding & Integration**
-  * [[4-Rebuild-the-Project]]
-  * [[5-Adjust-Level-C]]
+  * [[Rebuild-the-Project]]
+  * [[Adjust-Level-C]]
 * **Deployment**
-  * [[6-Testing]]
+  * [[Testing]]
