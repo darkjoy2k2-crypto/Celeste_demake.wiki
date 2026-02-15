@@ -12,6 +12,9 @@ Open the 1-bit project in the ltdk folder from the celeste-demake repository.
 First, go to saving options and make szre, simolified is checked in the export features.
 
 Create or edit a level in world mode and name it.
+!!! Dimension in x MUST be at least 32 tiles and more important 》》 power of 2 《《. Keep the modulo for later: 32 tiles is 5. 64 means 6. 128 is seven. For success dont go bigger.
+
+Dimension in y should be at least 32 to fill a screen later. I did levels with maximum of 96 yet successfully. Dont blow it.
 
 Switch to layers mode. Draw walls and grids and spikes. Spikes must have exactly one stone tile attached to determinate its direction.
 
@@ -43,3 +46,9 @@ Open src/level.c.
 Paste the copief level-definition to the existing top level-definitions. Take care to use a unique and recognizable name.
 Get used how the existing levels are defined as example. 
 You nedd to create an uniqur area-const, a pickup-const, a platform-const. Locations are set in tile-coordinates (x*8). 
+
+Extend the last levels-const. Copy it, set the names of your unique area, pickup and platform-const. If you dont have pickups or platforms, use platforms-dummy etc and set count to 0.
+
+4. Testing.
+Rebuid the project and run the rom.
+In title press B & C & START to activate level-select. Select the last level and try.
