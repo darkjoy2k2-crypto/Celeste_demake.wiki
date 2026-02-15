@@ -6,6 +6,6 @@
   * [[Fitting-Graphics-for-Sega-Genesis]]
 * **Coding & Integration**
   * [[Rebuild-the-Project]]
-  * [[Adjust-Level-C]]
+  * [[Adjust-Level]]
 * **Deployment**
   * [[Testing]]
