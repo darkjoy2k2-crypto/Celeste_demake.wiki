@@ -25,25 +25,3 @@ This guide covers the technical workflow for adding new levels to the Celeste-De
 | 128 | 7 |
 
 > 💡 **Spike Direction:** Attach exactly one stone tile to a spike to determine its orientation.
-
----
-
-## 🎨 3. Graphics & Palette (Sega Genesis)
-The Genesis requires indexed 4-bit graphics (16 colors).
-
-1. **Open:** `ltdk/1bit/simplified/[Your_Level]/_composite.png`.
-2. **Transparency:** Fill all empty/transparent space with **Pink (255, 0, 255)**.
-3. **Convert to Indexed:**
-    * **Mode:** Indexed Color (16 colors, Adaptive, No Dither).
-    * **Load Palette:** Select `level_palette.act` from the `ltdk` folder.
-4. **Fix Index 0:** Go to **Image > Mode > Color Table**. Ensure the first color (Index 0) is the background/transparent color.
-5. **Save:** Place the finished PNG in `src/res/levels/`.
-
----
-
-## 💻 4. Code Integration
-
-### A. Resource Link (`src/res/levels.res`)
-Add your level image to the resource file:
-```c
-IMAGE my_level_gfx "levels/my_level.png" BEST
