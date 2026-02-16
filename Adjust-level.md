@@ -25,4 +25,4 @@ Navigate to the `levels_const` array at the end of `src/level.c`. This array tel
 * Set the `res_map` variable to match the unique name you created in `src/res/levels.res`.
 
 ---
-**Next Step:** [[6-Testing]]
+**Next Step:** [[Testing]]
