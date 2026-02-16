@@ -1,7 +1,7 @@
 ### 🏔️ Celeste-Demake Wiki
 
 * **Getting Started**
-  * [[How-to-create-a-level]]
+  * [[Prerequisites]]
 * **Graphics & Assets**
   * [[Fitting-Graphics-for-Sega-Genesis]]
 * **Coding & Integration**
