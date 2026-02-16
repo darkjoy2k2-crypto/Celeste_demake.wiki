@@ -21,4 +21,4 @@ You must build the project so **Intellisense** recognizes your new variables:
 5. **Copy the entire definition** (the array of hex values).
 
 ---
-**Next Step:** [[Adjust-Level-C]]
+**Next Step:** [[Adjust-Level]]
