@@ -25,4 +25,4 @@ The Sega Genesis requires a specific indexed color format. instructioare tailore
 4. **Export:** Save the image into the repository folder: `src/res/levels/`.
 
 ---
-**Next Step:** [[4-Rebuild-the-Project]]
+**Next Step:** [[Rebuild-the-Project]]
