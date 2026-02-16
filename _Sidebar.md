@@ -1,7 +1,7 @@
 ### 🏔️ Celeste-Demake Wiki
 
 * **Getting Started**
-  * [[Prerequisites]]
+  * [[Prerequistes]]
 * **Graphics & Assets**
   * [[Fitting-Graphics-for-Sega-Genesis]]
 * **Coding & Integration**
