@@ -25,4 +25,4 @@ A ready-to-use Python environment is required to run the `transformscript`.
 * **Verify:** If you are unsure, search "how to set environment values for Python" to ensure your terminal can execute python commands globally.
 
 ---
-**Next Step:** [[2-Designing-a-Level]]
+**Next Step:** [[Fitting-Graphics-for-Sega-Genesis]]
