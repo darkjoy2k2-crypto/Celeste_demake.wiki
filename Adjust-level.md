@@ -1,4 +1,4 @@
-# 🛠️ 5. Adjust level.c
+# 🛠️ 5. Adjust level
 
 This stage involves registering your transformed data into the game’s core logic. You will define the physical boundaries and entity locations for your level.
 
